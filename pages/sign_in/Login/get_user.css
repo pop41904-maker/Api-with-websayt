@@ -1,0 +1,77 @@
+*, *::after, *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    user-select: none;
+    overflow: hidden;
+}
+
+.Form-Data {
+    margin-left: 17%;
+    margin-top: 8%;
+    height: 60%;
+    width: 60%;
+    background-color: rgb(253, 249, 232);
+    border-left: 4px solid rgb(0, 0, 0);
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    box-shadow: 5px 7px 10px gray;
+}
+.Header-Text {
+    padding-left: 8%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 46pt;
+    color: rgb(255, 208, 0);
+    -webkit-text-stroke: 2px black;
+}
+.Input-Data:nth-of-type(1) {
+    margin-top: 4%;
+}
+.Input-Data {
+    margin-top: 3%;
+    margin-left: 6%;
+    height: 5vh;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding-left: 1%;
+    font-size: 26pt;
+    transition: transform 0.7s ease-in-out, box-shadow 0.8s ease-in-out ;
+}
+.Input-Data:focus {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 5px 7px 10px rgb(139, 116, 64);
+}
+.Button {
+    cursor: pointer;
+    margin-left: 37%;
+    margin-top: 13%;
+    height: 13%;
+    width: 28%;
+    background-color: rgb(252, 251, 247);
+    border: 3px solid rgb(48, 35, 0);
+    border-radius: 10px;
+    font-size: 32pt;
+    letter-spacing: 3px;
+    color: rgb(255, 208, 0);
+    -webkit-text-stroke: 1px black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: text-shadow 0.5s ease-in-out, border 0.4s ease-in, transform 0.5s ease-in-out, box-shadow 0.6s ease-in-out, background-color 0.4s ease-in;
+}
+.Button:hover {
+    border: 3px solid rgb(100, 82, 0);
+    background-color: rgb(253, 246, 149);
+    transform: scale(1.05) translateY(-10px);
+    box-shadow: 10px 10px 15px rgb(90, 68, 6);
+}
+.Button:active {
+    transition: text-shadow 0.05s ease-in-out, border 0.1s ease-in, transform 0.15s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.1s ease-in;
+    border: 3px solid rgb(51, 42, 0);
+    background-color: rgb(255, 241, 41);
+    transform: scale(0.97) translateY(-9px);
+    box-shadow: 5px 5px 10px rgb(156, 156, 156);
+}

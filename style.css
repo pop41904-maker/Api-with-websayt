@@ -1,0 +1,53 @@
+*, *::after, *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    user-select: none;
+    overflow: hidden;
+}
+
+.Blocks-Link {
+    margin-top: 2%;
+    margin-left: 10%;
+    height: 15%;
+    width: 80%;
+    border: 5px solid rgb(255, 208, 0);
+    background-color: rgb(255, 254, 213);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: text-shadow 0.5s ease-in-out, border 0.4s ease-in, transform 0.5s ease-in-out, box-shadow 0.6s ease-in-out, background-color 0.4s ease-in;
+}
+.Blocks-Link:hover {
+    text-shadow: 5px 4px 5px rgb(255, 230, 0);
+    border: 5px solid rgb(117, 96, 0);
+    background-color: rgb(253, 246, 149);
+    transform: scale(1.04) translateY(-10px);
+    box-shadow: 20px 10px 15px rgb(156, 156, 156);
+}
+.Blocks-Link:active {
+    transition: text-shadow 0.05s ease-in-out, border 0.1s ease-in, transform 0.15s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.1s ease-in;
+    text-shadow: 3px 2px 5px rgb(255, 230, 0);
+    border: 5px solid rgb(51, 42, 0);
+    background-color: rgb(255, 241, 41);
+    transform: scale(0.97) translateY(-10px);
+    box-shadow: 10px 5px 10px rgb(156, 156, 156);
+}
+
+.Link {
+    text-decoration: none;
+}
+
+.Title {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 50pt;
+    letter-spacing: 6px;
+    word-spacing: 10px;
+    color: rgb(255, 196, 0);
+    -webkit-text-stroke: 0.1px black;
+}
